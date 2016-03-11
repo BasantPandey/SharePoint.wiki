@@ -1,0 +1,3 @@
+Basant Pandey is an SharePoint 2010 certified developer who helps the people to implement and drive value from solutions based upon Microsoft SharePoint.
+
+Microsoft product expertise includes 2010/2013/Office-365, SharePoint, IIS, SQL Server, and Microsoft dynamic CRM. He also has wide experience of Management, Business intelligence, Records Management, Document Management, Taxonomy, Web Content Management, and Social Media Governance.
